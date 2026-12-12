@@ -1,0 +1,28 @@
+# Compiled executables
+backup
+daemon
+directory
+file_monitor
+file_monitor_daemon
+monitor
+resource
+tests/config_test
+
+# Runtime logs
+logs/*.log
+
+# Generated backup files
+backups/*
+
+# Temporary monitored files
+monitored/*
+
+# Object files
+*.o
+
+# Debug files
+*.out
+
+# Editor files
+.vscode/
+*.swp
